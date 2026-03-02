@@ -1,0 +1,52 @@
+# =========================
+# Java / Maven / Gradle
+# =========================
+target/
+build/
+.gradle/
+.mvn/
+*.class
+*.log
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+
+# =========================
+# Windows (por compatibilidad)
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+application-local.properties
